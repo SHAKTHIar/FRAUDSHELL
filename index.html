@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>FraudShield - Intelligent Job Fraud Detection</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Geist Font (Developer-tier typography) -->
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind Config to match application theme -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#2563eb",
+                        "primary-hover": "#1d4ed8",
+                        "surface": "#ffffff",
+                        "surface-variant": "#f7f9fb",
+                        "outline": "#e2e8f0",
+                        "text-main": "#191c1e",
+                        "text-muted": "#434655",
+                        "success": "#0F5132",
+                        "success-bg": "#E2F5EA",
+                        "error": "#ba1a1a",
+                        "error-bg": "#ffdad6"
+                    },
+                    "fontFamily": {
+                        "geist": ["Geist", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body { 
+            font-family: 'Geist', sans-serif; 
+            background-color: #f7f9fb; 
+            color: #191c1e; 
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Carbon Direct inspired crisp grid lines and shadows */
+        .technical-border { border: 1px solid #e2e8f0; }
+        .technical-shadow { box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05), 0 2px 4px -2px rgba(15, 23, 42, 0.05); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        
+        /* Editorial Typography matching authoritative tone */
+        h1, h2, h3 { letter-spacing: -0.03em; }
+    </style>
+</head>
+<body class="bg-surface-variant text-text-main min-h-screen flex flex-col pt-20">
+
+    <!-- Top Navigation -->
+    <nav class="bg-surface fixed top-0 w-full z-50 technical-border transition-all duration-200 ease-in-out">
+        <div class="flex justify-between items-center px-6 lg:px-12 py-4 max-w-[1440px] mx-auto">
+            <div class="flex items-center gap-4">
+                <span class="font-geist text-xl font-bold text-primary tracking-tight">FraudShield</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 font-geist text-sm font-medium">
+                <a class="text-text-muted hover:text-primary transition-colors" href="#technology">Technology</a>
+                <a class="text-text-muted hover:text-primary transition-colors" href="#security">Security</a>
+                <a class="text-text-muted hover:text-primary transition-colors" href="#intelligence">Intelligence</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="http://localhost:8501" class="font-geist text-sm bg-primary text-white px-5 py-2.5 rounded hover:bg-primary-hover transition-colors font-semibold shadow-sm">
+                    Launch Application
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        
+        <!-- Hero Section (High contrast, technical grid feel) -->
+        <section class="relative pt-24 pb-20 px-6 lg:px-12 overflow-hidden border-b border-outline">
+            <div class="absolute inset-0 z-0 opacity-40 pointer-events-none" style="background: radial-gradient(circle at 80% 20%, #dbe1ff 0%, transparent 40%), radial-gradient(circle at 20% 80%, #eceef0 0%, transparent 40%);"></div>
+            
+            <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+                <div class="flex flex-col gap-6 lg:col-span-6">
+                    <span class="inline-flex items-center gap-2 bg-blue-50 text-primary px-3 py-1.5 rounded-md w-fit font-geist text-xs font-semibold technical-border tracking-wide uppercase">
+                        <span class="material-symbols-outlined text-[16px]">verified_user</span>
+                        Advanced Threat Protection
+                    </span>
+                    
+                    <h1 class="font-geist text-5xl lg:text-[64px] leading-[1.05] font-bold text-text-main">
+                        Apply with confidence.<br/>Detect fraud before it happens.
+                    </h1>
+                    
+                    <p class="font-geist text-lg text-text-muted font-normal max-w-xl mt-2 leading-relaxed">
+                        FraudShield uses advanced logistic regression and NLP to analyze job postings in seconds, protecting you from sophisticated employment scams and identity theft.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 pt-6">
+                        <a href="http://localhost:8501" class="bg-primary text-white hover:bg-primary-hover font-geist font-semibold px-8 py-3.5 rounded-md transition-all flex items-center justify-center gap-2 shadow-sm">
+                            Start Free Analysis
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                        </a>
+                        <a href="#technology" class="bg-surface text-text-main technical-border hover:bg-surface-variant font-geist font-semibold px-8 py-3.5 rounded-md transition-all flex items-center justify-center gap-2 shadow-sm">
+                            How it works
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-6 relative w-full aspect-square lg:aspect-[4/3] rounded-xl overflow-hidden technical-border technical-shadow">
+                    <img class="w-full h-full object-cover" alt="Dashboard visualization" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSk1KKbY_VZcXktjfJ34_eNM13BhfC88OpL6-FwJdOMcZ7ABbNIzGchhX84iOkNZA97cz4InxAOcvXfgqwAySRcq8QcMl7-Fr8bo-X7gbbeHbuIpypawUSkeQMipXdpLIJRvyXyKQDCj-x5JYWDj23phZgdzo_TdFS47V6ARfIgqx6hZlEDACMqqfkSMLfrLNu0cDU-6dXv5-LhBJH-Ajk0x-7lVlPxbduRmM92va4KSZap-7r8kT7"/>
+                    
+                    <!-- Decorative overlay UI -->
+                    <div class="absolute bottom-6 left-6 bg-surface/90 backdrop-blur-md p-4 rounded-md technical-border flex items-center gap-3 shadow-lg">
+                        <div class="w-10 h-10 rounded bg-success-bg text-success flex items-center justify-center">
+                            <span class="material-symbols-outlined">check_circle</span>
+                        </div>
+                        <div>
+                            <div class="font-geist font-bold text-text-main text-sm">Scan Complete</div>
+                            <div class="font-geist text-text-muted text-xs mt-0.5">0 threats detected</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust & Benefits Section (Data-heavy, authoritative grid) -->
+        <section id="security" class="py-24 bg-surface border-b border-outline">
+            <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+                <div class="text-left mb-16 max-w-3xl">
+                    <h2 class="font-geist text-4xl font-bold text-text-main mb-4">Enterprise-grade intelligence for individuals.</h2>
+                    <p class="font-geist text-lg text-text-muted">A security architecture designed to protect your identity and career prospects with unprecedented clarity and speed.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Benefit 1 -->
+                    <div class="bg-surface-variant rounded-lg p-8 technical-border hover:technical-shadow transition-shadow">
+                        <div class="w-12 h-12 bg-blue-100 text-primary rounded flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-2xl" data-weight="fill">bolt</span>
+                        </div>
+                        <h3 class="font-geist text-xl font-bold text-text-main mb-3">Real-time Analysis</h3>
+                        <p class="font-geist text-text-muted leading-relaxed">Get instant risk assessments based on thousands of historical fraud patterns and live market linguistic data.</p>
+                    </div>
+                    
+                    <!-- Benefit 2 -->
+                    <div class="bg-surface-variant rounded-lg p-8 technical-border hover:technical-shadow transition-shadow">
+                        <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-2xl" data-weight="fill">analytics</span>
+                        </div>
+                        <h3 class="font-geist text-xl font-bold text-text-main mb-3">Deep Explainability</h3>
+                        <p class="font-geist text-text-muted leading-relaxed">We don't just give you a score; we show you the exact signals, TF-IDF weights, and metadata that triggered the assessment.</p>
+                    </div>
+                    
+                    <!-- Benefit 3 -->
+                    <div class="bg-surface-variant rounded-lg p-8 technical-border hover:technical-shadow transition-shadow">
+                        <div class="w-12 h-12 bg-slate-200 text-slate-700 rounded flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-2xl" data-weight="fill">lock</span>
+                        </div>
+                        <h3 class="font-geist text-xl font-bold text-text-main mb-3">Privacy First</h3>
+                        <p class="font-geist text-text-muted leading-relaxed">Your data is analyzed securely within your local session and never sold to third parties. Minimal data retention is guaranteed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it Works Section (Terminal/Code interface reference) -->
+        <section id="technology" class="py-24 px-6 lg:px-12 bg-surface-variant">
+            <div class="max-w-[1440px] mx-auto">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    
+                    <div class="flex-1 w-full">
+                        <h2 class="font-geist text-4xl font-bold text-text-main mb-12">Identify risk in three precise steps.</h2>
+                        
+                        <div class="space-y-10 relative before:absolute before:inset-y-0 before:left-[22px] before:w-px before:bg-outline">
+                            <!-- Step 1 -->
+                            <div class="relative flex gap-8 z-10 group cursor-default">
+                                <div class="w-11 h-11 rounded bg-surface technical-border text-text-main flex items-center justify-center font-geist font-bold text-lg shrink-0 group-hover:border-primary group-hover:text-primary transition-colors">1</div>
+                                <div class="pt-2">
+                                    <h4 class="font-geist text-lg font-bold text-text-main mb-2">Paste a job posting</h4>
+                                    <p class="font-geist text-text-muted leading-relaxed">Simply copy the text of the job title, description, and requirements into our secure analysis engine.</p>
+                                </div>
+                            </div>
+                            <!-- Step 2 -->
+                            <div class="relative flex gap-8 z-10 group cursor-default">
+                                <div class="w-11 h-11 rounded bg-surface technical-border text-text-main flex items-center justify-center font-geist font-bold text-lg shrink-0 group-hover:border-primary group-hover:text-primary transition-colors">2</div>
+                                <div class="pt-2">
+                                    <h4 class="font-geist text-lg font-bold text-text-main mb-2">AI extracts linguistic signals</h4>
+                                    <p class="font-geist text-text-muted leading-relaxed">Our Logistic Regression model vectorizes the text, scanning for urgency markers, suspicious payment requests, and over-optimistic phrasing.</p>
+                                </div>
+                            </div>
+                            <!-- Step 3 -->
+                            <div class="relative flex gap-8 z-10 group cursor-default">
+                                <div class="w-11 h-11 rounded bg-surface technical-border text-text-main flex items-center justify-center font-geist font-bold text-lg shrink-0 group-hover:border-primary group-hover:text-primary transition-colors">3</div>
+                                <div class="pt-2">
+                                    <h4 class="font-geist text-lg font-bold text-text-main mb-2">Apply with total clarity</h4>
+                                    <p class="font-geist text-text-muted leading-relaxed">Review the detailed risk report and probability score. If the posting is clean, proceed with your application confidently.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Terminal UI Mockup -->
+                    <div class="flex-1 w-full bg-slate-900 rounded-xl p-6 border border-slate-700 h-full flex flex-col shadow-2xl">
+                        <div class="flex gap-2 mb-6">
+                            <div class="w-3 h-3 rounded-full bg-slate-700"></div>
+                            <div class="w-3 h-3 rounded-full bg-slate-700"></div>
+                            <div class="w-3 h-3 rounded-full bg-slate-700"></div>
+                        </div>
+                        <div class="font-mono text-sm text-slate-300 space-y-3">
+                            <div class="text-blue-400">> fraudshield analyze --target "job_desc.txt"</div>
+                            <div class="text-slate-400">Initializing TF-IDF Vectorizer [17,880 vocabulary terms]...</div>
+                            <div class="text-slate-400">Extracting linguistic features... [ok]</div>
+                            <div class="text-slate-400">Checking domain reputation... [ok]</div>
+                            <div class="text-slate-400">Cross-referencing historical fraud patterns... [ok]</div>
+                            <div class="mt-4">
+                                <span class="text-emerald-400">SUCCESS</span> Analysis complete in 0.42s
+                            </div>
+                            <div class="mt-6 p-4 bg-slate-800/50 rounded border border-slate-700 text-slate-200">
+                                <div class="text-emerald-400 font-bold mb-2">Risk Score: Low (12.2%)</div>
+                                <div>Verdict: APPEARS LEGITIMATE</div>
+                                <div class="text-slate-400 mt-2 text-xs">No significant fraud vectors detected. Semantic alignment with standard professional roles confirmed.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="py-24 bg-surface border-y border-outline">
+            <div class="max-w-[1000px] mx-auto px-6 lg:px-12 text-center">
+                <span class="material-symbols-outlined text-4xl text-blue-200 mb-6 block">format_quote</span>
+                <blockquote class="font-geist text-2xl md:text-3xl text-text-main font-medium italic mb-10 leading-snug">
+                    "FraudShield brought the rigor of enterprise security to my job search. It caught a sophisticated scam that looked entirely legitimate. The level of technical explainability is unmatched."
+                </blockquote>
+                <div class="flex items-center justify-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-surface-variant overflow-hidden border border-outline">
+                        <img class="w-full h-full object-cover" alt="User Avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSpdfNSZcHjy-Mg7DMetybR_xnZyEk5uh54REOXCF0DGKxmGkj0g3fNXY7Fy8bxLXhnJHkCmaK58dDxupk8FEoACNWzkiKfGgvrcxpVZsUzFXRUEnnAJmpGVakL3630LwOkSoHbGA0d6xH0RqFQdJ1OGPFFmxFn7_h0P8xLwSuoZAsFrZoqhs3W7WU04kI14CPQRbuUgJ_EQGI-QwQJG07XTRf0fSLgCjKBlCvhZ-cX_n5DWe2I2Cu"/>
+                    </div>
+                    <div class="text-left">
+                        <div class="font-geist font-bold text-text-main text-sm">Sarah Jenkins</div>
+                        <div class="font-geist text-text-muted text-xs mt-0.5">Senior Backend Developer</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom CTA -->
+        <section class="py-20 bg-primary text-white text-center px-6">
+            <h2 class="font-geist text-3xl font-bold mb-6">Ready to secure your job search?</h2>
+            <p class="font-geist text-blue-100 mb-8 max-w-xl mx-auto">Stop guessing if an opportunity is real. Start using data-driven intelligence today.</p>
+            <a href="http://localhost:8501" class="inline-block bg-white text-primary hover:bg-surface-variant font-geist font-bold px-10 py-4 rounded-md transition-all shadow-md">
+                Launch FraudShield Application
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface text-text-muted border-t border-outline">
+        <div class="flex flex-col md:flex-row justify-between items-center px-6 lg:px-12 py-10 max-w-[1440px] mx-auto">
+            <div class="font-geist font-semibold text-text-main mb-4 md:mb-0">
+                © 2026 FraudShield AI. Secure Intelligence.
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 font-geist text-sm">
+                <a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+                <a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+                <a class="hover:text-primary transition-colors" href="#">Security Whitepaper</a>
+                <a class="hover:text-primary transition-colors" href="https://github.com/google/fraudshield" target="_blank">Open Source</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
